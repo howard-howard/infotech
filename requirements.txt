@@ -1,0 +1,9 @@
+# Core ETL, Spatial Indexing, and Embedded Columnar Data Warehouse
+polars>=1.0.0
+duckdb>=1.0.0
+h3>=3.7.6
+numpy>=1.24.0
+
+# Copernicus Climate Data Store API Extraction
+cdsapi>=0.7.0
+python-dotenv>=1.0.0

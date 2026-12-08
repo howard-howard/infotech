@@ -1,0 +1,17 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment secrets
+.env
+
+# Large binary data & DuckDB files (hosted via GitHub Releases)
+data/
+*.duckdb
+*.duckdb.wal
+*.grib
+*.csv
+*.parquet
